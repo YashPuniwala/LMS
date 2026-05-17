@@ -1,0 +1,24 @@
+
+> backend@1.0.0 dev
+> nodemon --ext ts --exec ts-node ./src/app.ts
+
+[1G[0K[33m[nodemon] 3.1.9[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: ts[39m
+[32m[nodemon] starting `ts-node ./src/app.ts`[39m
+MongoDB connected
+Error: listen EADDRINUSE: address already in use :::3000
+[90m    at Server.setupListenHandle [as _listen2] (node:net:1908:16)[39m
+[90m    at listenInCluster (node:net:1965:12)[39m
+[90m    at Server.listen (node:net:2067:7)[39m
+    at Function.listen [90m(/home/runner/workspace/backend/[39mnode_modules/[4mexpress[24m/lib/application.js:635:24[90m)[39m
+    at [90m/home/runner/workspace/backend/[39msrc/config/database.ts:11:11
+[90m    at processTicksAndRejections (node:internal/process/task_queues:95:5)[39m {
+  code: [32m'EADDRINUSE'[39m,
+  errno: [33m-98[39m,
+  syscall: [32m'listen'[39m,
+  address: [32m'::'[39m,
+  port: [33m3000[39m
+}
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m

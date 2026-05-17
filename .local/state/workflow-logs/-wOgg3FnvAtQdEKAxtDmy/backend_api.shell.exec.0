@@ -1,0 +1,11 @@
+
+> backend@1.0.0 dev
+> nodemon --ext ts --exec ts-node ./src/app.ts
+
+[1G[0K[33m[nodemon] 3.1.9[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: ts[39m
+[32m[nodemon] starting `ts-node ./src/app.ts`[39m
+MongoDB connected
+Server is running on Port : 3000

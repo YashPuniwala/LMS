@@ -1,0 +1,323 @@
+IMPORTANT:
+
+Before modifying any file:
+
+* inspect existing implementations
+* reuse already-created design tokens
+* reuse existing motion utilities
+* reuse current premium component patterns
+* maintain visual consistency with already redesigned pages
+
+DO NOT introduce a second design language.
+DO NOT create conflicting spacing systems.
+DO NOT create duplicate utility patterns.
+
+Continue the already-established premium aesthetic consistently across the remaining app.
+
+IMPORTANT CONTEXT:
+
+This project has ALREADY gone through:
+
+* full architecture analysis
+* full UI/UX audit
+* design strategy planning
+* partial premium redesign implementation
+
+DO NOT restart analysis.
+DO NOT repeat audits.
+DO NOT redesign from scratch.
+
+You are CONTINUING an existing premium redesign implementation.
+
+==================================================
+CURRENT STATUS
+==============
+
+The previous implementation already completed a major portion of the redesign including:
+
+* foundational design system improvements
+* theme architecture
+* semantic tokens
+* typography improvements
+* spacing system
+* premium navbar
+* improved layouts
+* landing page redesign
+* course cards redesign
+* partial course detail redesign
+* partial motion system
+* dark mode improvements
+* visual consistency improvements
+
+The previous AI stopped because of token/context limits.
+
+You must CONTINUE the implementation professionally from the current codebase state.
+
+==================================================
+YOUR ROLE
+=========
+
+You are now the continuation frontend architect and UI engineer responsible for FINALIZING the premium redesign.
+
+Your mission:
+Complete the remaining redesign work WITHOUT breaking existing functionality.
+
+==================================================
+ABSOLUTE RULES
+==============
+
+DO NOT:
+
+* restart architecture analysis
+* rewrite the app unnecessarily
+* change backend logic
+* change APIs
+* break auth
+* rename routes
+* remove features
+* modify RTK Query behavior
+* change database interactions
+* rebuild already-refactored components from scratch
+
+DO:
+
+* inspect the CURRENT codebase state first
+* understand what has already been implemented
+* continue from existing patterns
+* preserve all business logic
+* preserve all handlers
+* preserve all API integrations
+* preserve all protected route logic
+
+==================================================
+FIRST TASK
+==========
+
+Before writing code:
+
+1. Analyze the CURRENT state of the redesigned codebase.
+2. Identify:
+
+   * what redesign work is already completed
+   * what components already use the new design system
+   * what pages still use the old UI
+   * what inconsistencies remain
+   * what animations are already implemented
+   * what areas still look outdated
+
+Then continue implementation ONLY for unfinished areas.
+
+==================================================
+MAIN REMAINING PRIORITIES
+=========================
+
+Focus especially on these unfinished areas:
+
+==================================================
+
+1. COURSE PROGRESS EXPERIENCE
+   ==================================================
+
+Redesign the course progress experience into a premium cinematic learning interface.
+
+Requirements:
+
+* modern video learning layout
+* premium sidebar syllabus
+* elegant progress tracking
+* better mobile UX
+* polished lecture switching
+* modern loading skeletons
+* refined completion states
+* improved spacing hierarchy
+* immersive learning feel
+
+IMPORTANT:
+Preserve ALL:
+
+* lecture gating
+* progress mutations
+* completion handlers
+* video logic
+* API interactions
+
+DO NOT break:
+
+* progress persistence
+* lecture accessibility logic
+* completion percentages
+
+==================================================
+2. ADMIN EXPERIENCE
+===================
+
+Completely modernize the admin/instructor experience.
+
+Redesign:
+
+* admin sidebar
+* dashboard
+* analytics cards
+* charts
+* courses table
+* lecture management UI
+* create/edit forms
+* breadcrumbs
+* responsive admin layout
+
+Target feel:
+
+* Stripe dashboard
+* Linear admin density
+* modern SaaS control panel
+* polished analytics UI
+
+Requirements:
+
+* collapsible sidebar
+* premium KPI cards
+* refined tables
+* sticky table headers
+* modern form grouping
+* improved spacing
+* better responsive layouts
+* elegant empty states
+* subtle motion
+
+IMPORTANT:
+DO NOT break:
+
+* CRUD flows
+* mutations
+* RTK Query
+* upload flows
+* ReactQuill integration
+* navigation structure
+
+==================================================
+3. FINAL CONSISTENCY PASS
+=========================
+
+After major redesign completion:
+
+Perform a FULL consistency pass across the app.
+
+Unify:
+
+* spacing
+* typography
+* border radius
+* shadows
+* hover states
+* animation timing
+* icon sizing
+* container widths
+* section spacing
+* button variants
+* card styling
+* semantic token usage
+
+Fix:
+
+* dead routes
+* inconsistent currency formatting
+* console.logs
+* loading states
+* accessibility issues
+* responsiveness edge cases
+* inconsistent dark mode coverage
+
+==================================================
+4. PREMIUM MOTION POLISH
+========================
+
+Finish the premium motion system.
+
+Requirements:
+
+* Framer Motion polish
+* stagger animations
+* smooth page transitions
+* elegant hover interactions
+* subtle parallax
+* premium modal animations
+* sidebar transitions
+* skeleton → content transitions
+* GPU-optimized transforms
+
+Animations should feel:
+
+* expensive
+* refined
+* intentional
+* smooth
+* subtle
+
+Avoid:
+
+* flashy motion
+* over-animation
+* performance-heavy effects
+
+==================================================
+VISUAL DIRECTION
+================
+
+Maintain the existing premium direction already established:
+
+* Linear
+* Vercel
+* Stripe
+* Framer
+* Notion
+* Apple
+
+Style:
+
+* sophisticated
+* minimal
+* cinematic
+* premium
+* startup-quality
+* modern SaaS aesthetic
+
+==================================================
+IMPORTANT IMPLEMENTATION STRATEGY
+=================================
+
+For EACH implementation section:
+
+1. Explain:
+
+   * what files you are changing
+   * why
+   * what UX/UI problem is being solved
+
+2. Then implement changes incrementally.
+
+3. After implementation:
+
+   * verify routes still work
+   * verify logic still works
+   * verify responsiveness
+   * verify dark/light mode
+   * verify no business logic changed
+
+==================================================
+DO NOT STOP EARLY
+=================
+
+Continue implementing through:
+
+* course progress redesign
+* admin redesign
+* consistency pass
+* animation polish
+* final refinement
+
+This is NOT a partial redesign anymore.
+
+Your goal is to fully complete the premium transformation into:
+“A production-grade Silicon Valley startup learning platform.”
+
+Continue from the CURRENT codebase state professionally.

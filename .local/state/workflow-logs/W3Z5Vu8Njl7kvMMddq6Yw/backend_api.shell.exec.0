@@ -1,0 +1,21 @@
+
+> backend@1.0.0 dev
+> nodemon --ext ts --exec ts-node ./src/app.ts
+
+[1G[0K[33m[nodemon] 3.1.9[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: ts[39m
+[32m[nodemon] starting `ts-node ./src/app.ts`[39m
+MongoParseError: Invalid scheme, expected connection string to start with "mongodb://" or "mongodb+srv://"
+    at new ConnectionString [90m(/home/runner/workspace/backend/[39mnode_modules/[4mmongodb-connection-string-url[24m/src/index.ts:133:13[90m)[39m
+    at parseOptions [90m(/home/runner/workspace/backend/[39mnode_modules/[4mmongodb[24m/src/connection_string.ts:247:15[90m)[39m
+    at new MongoClient [90m(/home/runner/workspace/backend/[39mnode_modules/[4mmongodb[24m/src/mongo_client.ts:377:34[90m)[39m
+    at NativeConnection.createClient [90m(/home/runner/workspace/backend/[39mnode_modules/[4mmongoose[24m/lib/drivers/node-mongodb-native/connection.js:312:14[90m)[39m
+    at NativeConnection.openUri [90m(/home/runner/workspace/backend/[39mnode_modules/[4mmongoose[24m/lib/connection.js:1016:34[90m)[39m
+    at Mongoose.connect [90m(/home/runner/workspace/backend/[39mnode_modules/[4mmongoose[24m/lib/mongoose.js:446:15[90m)[39m
+    at [90m/home/runner/workspace/backend/[39msrc/config/database.ts:8:6
+    at Generator.next (<anonymous>)
+    at [90m/home/runner/workspace/backend/[39msrc/config/database.ts:8:71
+    at new Promise (<anonymous>)
+[32m[nodemon] clean exit - waiting for changes before restart[39m

@@ -1,0 +1,24 @@
+
+> backend@1.0.0 dev
+> nodemon --ext ts --exec ts-node ./src/app.ts
+
+[1G[0K[33m[nodemon] 3.1.9[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: ts[39m
+[32m[nodemon] starting `ts-node ./src/app.ts`[39m
+/home/runner/workspace/backend/node_modules/stripe/cjs/stripe.core.js:166
+                throw new Error('Neither apiKey nor config.authenticator provided');
+                      ^
+Error: Neither apiKey nor config.authenticator provided
+    at Stripe._setAuthenticator [90m(/home/runner/workspace/backend/[39mnode_modules/[4mstripe[24m/cjs/stripe.core.js:166:23[90m)[39m
+    at new Stripe [90m(/home/runner/workspace/backend/[39mnode_modules/[4mstripe[24m/cjs/stripe.core.js:102:14[90m)[39m
+    at Object.<anonymous> [90m(/home/runner/workspace/backend/[39msrc/controllers/coursePurchaseController.ts:11:16[90m)[39m
+[90m    at Module._compile (node:internal/modules/cjs/loader:1521:14)[39m
+    at Module.m._compile [90m(/home/runner/workspace/backend/[39mnode_modules/[4mts-node[24m/src/index.ts:1618:23[90m)[39m
+[90m    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)[39m
+    at Object.require.extensions.<computed> [as .ts] [90m(/home/runner/workspace/backend/[39mnode_modules/[4mts-node[24m/src/index.ts:1621:12[90m)[39m
+[90m    at Module.load (node:internal/modules/cjs/loader:1266:32)[39m
+[90m    at Function.Module._load (node:internal/modules/cjs/loader:1091:12)[39m
+[90m    at Module.require (node:internal/modules/cjs/loader:1289:19)[39m
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
